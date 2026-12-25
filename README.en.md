@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="96" height="96" alt="WeChatAssistant Logo" />
+<img src="docs/cover.png" alt="WeChatAssistant cover" width="800" />
 
 # WeChatAssistant
 
